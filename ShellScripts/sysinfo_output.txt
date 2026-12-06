@@ -1,0 +1,14 @@
+System information | Ayyushi | [redacted] | 2026-12-06 10:05:22 UTC
+Logical CPUs: 12
+CPU model: Intel(R) Core(TM) i9-8950HK CPU @ 2.90GHz
+Cores: 6
+Total memory: 7.6Gi
+Used memory: 570Mi
+
+Top three processes by CPU usage
+PID       CPU%     COMMAND
+      1   1.3 systemd
+     89   0.5 systemd-udevd
+    158   0.3 networkd-dispat
+
+Report generated successfully.
