@@ -27,3 +27,14 @@ Check captured output before making it public. Keep the backup archive outside t
 ## Publication status
 
 The API files are live-response captures. Script execution and Linux output capture require an accessible Linux terminal. The capstone candidate is committed locally. The existing [Lab 4.6 site](https://ayyushiithegreat.github.io/DEVELOPER-PORTFOLIO/) is live at its own URL. The exact DeveloperPortfolio repository and its Pages deployment are pending.
+
+
+## Profile screenshots
+
+### [GitHub profile](https://github.com/ayyushiithegreat)
+
+![Ayyushi’s GitHub profile](Screenshots/github_profile.png)
+
+### [LinkedIn profile](https://www.linkedin.com/in/ayushi-roy-a8768a430/)
+
+![Ayyushi’s LinkedIn profile](Screenshots/linkedin_profile.png)
